@@ -11,4 +11,6 @@ see [this file](https://raw.githubusercontent.com/subugoe/metrics-website/master
 `</div>`  
 `</div>`
 
+Markdown is allowed in each content space (left/right).
+
 _related issue: [#42](https://github.com/subugoe/metrics-website/issues/42)_
