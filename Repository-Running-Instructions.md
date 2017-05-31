@@ -1,7 +1,7 @@
 # Requirements
 * Node version 7.10.0
 * Gem version 2.5.2
-* Ruby version 2.4.1
+* Ruby version 2.3.3
 * Ruby DevKit (to build DevKit follow the instructions on https://github.com/oneclick/rubyinstaller/wiki/Development-Kit#building-the-devkit)
 * Jekyll version 2.5.2
 * NPM version 4.6.1
