@@ -1,6 +1,6 @@
 # Requirements
-* Node version 7.10.0 
-* Gem version 2.5.2
+* Node version 7.10.0 for executing JavaScript code server-side.
+* Gem version 2.5.2 to install libraries and manage RubyGems
 * Ruby version 2.3.3 
 * Ruby DevKit (to build DevKit follow the instructions on https://github.com/oneclick/rubyinstaller/wiki/Development-Kit#building-the-devkit)
 * Jekyll version 3.4.3 to generate static the website 
