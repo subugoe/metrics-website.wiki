@@ -1,10 +1,10 @@
 # Requirements
 * Node version 7.10.0 
 * Gem version 2.5.2
-* Ruby version 2.3.3
+* Ruby version 2.3.3 
 * Ruby DevKit (to build DevKit follow the instructions on https://github.com/oneclick/rubyinstaller/wiki/Development-Kit#building-the-devkit)
-* Jekyll version 3.4.3
-* NPM version 4.6.1
+* Jekyll version 3.4.3 to generate static the website 
+* NPM version 4.6.1 to run scripts included in package.json file 
 
 # Steps
 Open a terminal, go into the metrics-website folder and follow the instructions below:
